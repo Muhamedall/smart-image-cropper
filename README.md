@@ -1,29 +1,56 @@
-# smart-image-cropper
+# Smart Image Cropper
 
-This template should help get you started developing with Vue 3 in Vite.
+A modern Vue 3 application that allows users to upload images and generate smart crops tailored for different social media platforms using Uploadcare's AI-powered image transformations.
 
-## Recommended IDE Setup
+##  Live Demo
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+[ View Deployed App](https://smart-image-cropper.vercel.app/)
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Tech Stack
 
-## Project Setup
+- **Vue 3** + **Vite**
+- **Composition API** with `<script setup>`
+- **SCSS** with CSS custom properties
+- **Uploadcare** for image uploads, smart cropping, and transformations
+- **Responsive Design** with modern layout techniques
+- **TypeScript** for type safety (optional but recommended)
 
-```sh
+---
+
+##  Features
+
+### 1.  Image Upload System
+- Upload via Uploadcare with drag-and-drop support
+- Accepts JPEG, PNG, WebP
+- Upload progress indicator
+- Live preview grid of uploaded images
+
+### 2. Social Media Preview Generator
+- Generates smart crops for major platforms:
+  - Instagram (1:1, 4:5, 16:9)
+  - Facebook
+  - Twitter
+  - LinkedIn
+- Uses Uploadcare's smart crop capabilities
+- Responsive grid layout with platform-specific styling
+- Individual & bulk image downloads
+
+---
+
+
+---
+
+##  Installation & Setup
+
+
+# Clone the project
+git clone https://github.com/Muhamedall/smart-image-cropper.git
+cd smart-image-cropper
+
+# Install dependencies
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+# Run local development server
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
